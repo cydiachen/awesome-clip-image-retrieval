@@ -29,181 +29,19 @@ CLIP and Text-Image Retrieval papers with CLIP/VLM separated (Feb-Mar 2026)
 
 Improvements to CLIP architecture, training, and representations
 
-| [FB-CLIP: Fine-Grained Zero-Shot Anomaly Detection with Foreground-Background Disentanglement](http://arxiv.org/abs/2603.19608v1) | Ming Hu et al. | arXiv | Fine-grained anomaly detection is crucial in industrial and medical applications, but labeled... | [PDF](https://arxiv.org/pdf/2603.19608v1) |
-
-| [MagicSeg: Open-World Segmentation Pretraining via Counterfactural Diffusion-Based Auto-Generation](http://arxiv.org/abs/2603.19575v1) | Kaixin Cai et al. | arXiv | Open-world semantic segmentation presently relies significantly on extensive image-text pair... | [PDF](https://arxiv.org/pdf/2603.19575v1) |
-
-| [VEPO: Variable Entropy Policy Optimization for Low-Resource Language Foundation Models](http://arxiv.org/abs/2603.19152v1) | Chonghan Liu et al. | arXiv | Large language models frequently exhibit suboptimal performance on low resource languages,... | [PDF](https://arxiv.org/pdf/2603.19152v1) |
-
-| [TAU-R1: Visual Language Model for Traffic Anomaly Understanding](http://arxiv.org/abs/2603.19098v1) | Yuqiang Lin et al. | arXiv | Traffic Anomaly Understanding (TAU) is important for traffic safety in Intelligent... | [PDF](https://arxiv.org/pdf/2603.19098v1) |
-
-| [When Differential Privacy Meets Wireless Federated Learning: An Improved Analysis for Privacy and Convergence](http://arxiv.org/abs/2603.19040v1) | Chen Yaoling et al. | arXiv | Differentially private wireless federated learning (DPWFL) is a promising framework for... | [PDF](https://arxiv.org/pdf/2603.19040v1) |
-
-| [Learn for Variation: Variationally Guided AAV Trajectory Learning in Differentiable Environments](http://arxiv.org/abs/2603.18853v1) | Xiucheng Wang et al. | arXiv | Autonomous aerial vehicles (AAVs) empower sixth-generation (6G) Internet-of-Things (IoT)... | [PDF](https://arxiv.org/pdf/2603.18853v1) |
-
-| [HiMu: Hierarchical Multimodal Frame Selection for Long Video Question Answering](http://arxiv.org/abs/2603.18558v1) | Dan Ben-Ami et al. | arXiv | Long-form video question answering requires reasoning over extended temporal contexts, making... | [PDF](https://arxiv.org/pdf/2603.18558v1) |
-
-| [DriveVLM-RL: Neuroscience-Inspired Reinforcement Learning with Vision-Language Models for Safe and Deployable Autonomous Driving](http://arxiv.org/abs/2603.18315v1) | Zilin Huang et al. | arXiv | Ensuring safe decision-making in autonomous vehicles remains a fundamental challenge despite... | [PDF](https://arxiv.org/pdf/2603.18315v1) |
-
-| [Differential Attention-Augmented BiomedCLIP with Asymmetric Focal Optimization for Imbalanced Multi-Label Video Capsule Endoscopy Classification](http://arxiv.org/abs/2603.17879v1) | Podakanti Satyajith Chary et al. | arXiv | This work presents a multi-label classification framework for video capsule endoscopy (VCE) that... | [PDF](https://arxiv.org/pdf/2603.17879v1) |
-
-| [ResNet-50 with Class Reweighting and Anatomy-Guided Temporal Decoding for Gastrointestinal Video Analysis](http://arxiv.org/abs/2603.17784v1) | Romil Imtiaz et al. | arXiv | We developed a multi-label gastrointestinal video analysis pipeline based on a ResNet-50 frame... | [PDF](https://arxiv.org/pdf/2603.17784v1) |
-
-| [Q-Drift: Quantization-Aware Drift Correction for Diffusion Model Sampling](http://arxiv.org/abs/2603.18095v1) | Sooyoung Ryu et al. | arXiv | Post-training quantization (PTQ) is a practical path to deploy large diffusion models, but... | [PDF](https://arxiv.org/pdf/2603.18095v1) |
-
-| [Toward Phonology-Guided Sign Language Motion Generation: A Diffusion Baseline and Conditioning Analysis](http://arxiv.org/abs/2603.17388v1) | Rui Hong et al. | arXiv | Generating natural, correct, and visually smooth 3D avatar sign language motion conditioned on... | [PDF](https://arxiv.org/pdf/2603.17388v1) |
-
-| [Astrolabe: Steering Forward-Process Reinforcement Learning for Distilled Autoregressive Video Models](http://arxiv.org/abs/2603.17051v1) | Songchun Zhang et al. | arXiv | Distilled autoregressive (AR) video models enable efficient streaming generation but frequently... | [PDF](https://arxiv.org/pdf/2603.17051v1) |
-
-| [Dual Stream Independence Decoupling for True Emotion Recognition under Masked Expressions](http://arxiv.org/abs/2603.16760v1) | Jinsheng Wei et al. | arXiv | Recongnizing true emotions from masked expressions is extremely challenging due to deliberate... | [PDF](https://arxiv.org/pdf/2603.16760v1) |
-
-| [CompDiff: Hierarchical Compositional Diffusion for Fair and Zero-Shot Intersectional Medical Image Generation](http://arxiv.org/abs/2603.16551v1) | Mahmoud Ibrahim et al. | arXiv | Generative models are increasingly used to augment medical imaging datasets for fairer AI. Yet a... | [PDF](https://arxiv.org/pdf/2603.16551v1) |
-
-| [Micro-AU CLIP: Fine-Grained Contrastive Learning from Local Independence to Global Dependency for Micro-Expression Action Unit Detection](http://arxiv.org/abs/2603.16302v1) | Jinsheng Wei et al. | arXiv | Micro-expression (ME) action units (Micro-AUs) provide objective clues for fine-grained genuine... | [PDF](https://arxiv.org/pdf/2603.16302v1) |
-
-| [Adversarial attacks against Modern Vision-Language Models](http://arxiv.org/abs/2603.16960v1) | Alejandro Paredes La Torre | arXiv | We study adversarial robustness of open-source vision-language model (VLM) agents deployed in a... | [PDF](https://arxiv.org/pdf/2603.16960v1) |
-
-| [Informationally Compressive Anonymization: Non-Degrading Sensitive Input Protection for Privacy-Preserving Supervised Machine Learning](http://arxiv.org/abs/2603.15842v1) | Jeremy J Samuelson | arXiv | Modern machine learning systems increasingly rely on sensitive data, creating significant... | [PDF](https://arxiv.org/pdf/2603.15842v1) |
-
-| [Question-guided Visual Compression with Memory Feedback for Long-Term Video Understanding](http://arxiv.org/abs/2603.15167v1) | Sosuke Yamao et al. | arXiv | In the context of long-term video understanding with large multimodal models, many frameworks... | [PDF](https://arxiv.org/pdf/2603.15167v1) |
-
-| [DamageArbiter: A CLIP-Enhanced Multimodal Arbitration Framework for Hurricane Damage Assessment from Street-View Imagery](http://arxiv.org/abs/2603.14837v1) | Yifan Yang et al. | arXiv | Analyzing street-view imagery with computer vision models for rapid, hyperlocal damage... | [PDF](https://arxiv.org/pdf/2603.14837v1) |
-
-| [Face-to-Face: A Video Dataset for Multi-Person Interaction Modeling](http://arxiv.org/abs/2603.14794v1) | Ernie Chu et al. | arXiv | Modeling the reactive tempo of human conversation remains difficult because most audio-visual... | [PDF](https://arxiv.org/pdf/2603.14794v1) |
-
-| [High-Fidelity 3D Facial Avatar Synthesis with Controllable Fine-Grained Expressions](http://arxiv.org/abs/2603.14781v1) | Yikang He et al. | arXiv | Facial expression editing methods can be mainly categorized into two types based on their... | [PDF](https://arxiv.org/pdf/2603.14781v1) |
-
-| [From $\boldsymbol{\logπ}$ to $\boldsymbolπ$: Taming Divergence in Soft Clipping via Bilateral Decoupled Decay of Probability Gradient Weight](http://arxiv.org/abs/2603.14389v1) | Xiaoliang Fu et al. | arXiv | Reinforcement Learning with Verifiable Rewards (RLVR) has catalyzed a leap in Large Language... | [PDF](https://arxiv.org/pdf/2603.14389v1) |
-
-| [Membership Inference for Contrastive Pre-training Models with Text-only PII Queries](http://arxiv.org/abs/2603.14222v1) | Ruoxi Cheng et al. | arXiv | Contrastive pretraining models such as CLIP and CLAP underpin many vision-language and... | [PDF](https://arxiv.org/pdf/2603.14222v1) |
-
-| [Walking Further: Semantic-aware Multimodal Gait Recognition Under Long-Range Conditions](http://arxiv.org/abs/2603.14189v1) | Zhiyang Lu et al. | arXiv | Gait recognition is an emerging biometric technology that enables non-intrusive and... | [PDF](https://arxiv.org/pdf/2603.14189v1) |
-
-| [Fair Benchmarking of Emerging One-Step Generative Models Against Multistep Diffusion and Flow Models](http://arxiv.org/abs/2603.14186v1) | Advaith Ravishankar et al. | arXiv | State-of-the-art text-to-image models produce high-quality images, but inference remains... | [PDF](https://arxiv.org/pdf/2603.14186v1) |
-
-| [Relationship-Aware Safety Unlearning for Multimodal LLMs](http://arxiv.org/abs/2603.14185v2) | Vishnu Narayanan Anilkumar et al. | arXiv | Generative multimodal models can exhibit safety failures that are inherently relational: two... | [PDF](https://arxiv.org/pdf/2603.14185v2) |
-
-| [DCP-CLIP:A Coarse-to-Fine Framework for Open-Vocabulary Semantic Segmentation with Dual Interaction](http://arxiv.org/abs/2603.13951v1) | Jing Wang et al. | arXiv | The recent years have witnessed the remarkable development for open-vocabulary semantic... | [PDF](https://arxiv.org/pdf/2603.13951v1) |
-
-| [Ghosts of Softmax: Complex Singularities That Limit Safe Step Sizes in Cross-Entropy](http://arxiv.org/abs/2603.13552v1) | Piyush Sao | arXiv | Optimization analyses for cross-entropy training rely on local Taylor models of the loss to... | [PDF](https://arxiv.org/pdf/2603.13552v1) |
-
-| [MIRAGE: Model-agnostic Industrial Realistic Anomaly Generation and Evaluation for Visual Anomaly Detection](http://arxiv.org/abs/2603.13507v1) | Jinwei Hu et al. | arXiv | Industrial visual anomaly detection (VAD) methods are typically trained on normal samples only,... | [PDF](https://arxiv.org/pdf/2603.13507v1) |
-
-| [Optimize Wider, Not Deeper: Consensus Aggregation for Policy Optimization](http://arxiv.org/abs/2603.12596v1) | Zelal Su et al. | arXiv | Proximal policy optimization (PPO) approximates the trust region update using multiple epochs of... | [PDF](https://arxiv.org/pdf/2603.12596v1) |
-
-| [Spatial Reasoning is Not a Free Lunch: A Controlled Study on LLaVA](http://arxiv.org/abs/2603.12545v1) | Nahid Alam et al. | arXiv | Vision-language models (VLMs) have advanced rapidly, yet they still struggle with basic spatial... | [PDF](https://arxiv.org/pdf/2603.12545v1) |
-
-| [Revisiting Model Stitching In the Foundation Model Era](http://arxiv.org/abs/2603.12433v2) | Zheda Mai et al. | arXiv | Model stitching, connecting early layers of one model (source) to later layers of another... | [PDF](https://arxiv.org/pdf/2603.12433v2) |
-
-| [EgoIntent: An Egocentric Step-level Benchmark for Understanding What, Why, and Next](http://arxiv.org/abs/2603.12147v1) | Ye Pan et al. | arXiv | Multimodal Large Language Models (MLLMs) have demonstrated remarkable video reasoning... | [PDF](https://arxiv.org/pdf/2603.12147v1) |
-
-| [Locating Demographic Bias at the Attention-Head Level in CLIP's Vision Encoder](http://arxiv.org/abs/2603.11793v1) | Alaa Yasser et al. | arXiv | Standard fairness audits of foundation models quantify that a model is biased, but not where... | [PDF](https://arxiv.org/pdf/2603.11793v1) |
-
-| [Controllable Egocentric Video Generation via Occlusion-Aware Sparse 3D Hand Joints](http://arxiv.org/abs/2603.11755v1) | Chenyangguang Zhang et al. | arXiv | Motion-controllable video generation is crucial for egocentric applications in virtual reality... | [PDF](https://arxiv.org/pdf/2603.11755v1) |
-
-| [BackdoorIDS: Zero-shot Backdoor Detection for Pretrained Vision Encoder](http://arxiv.org/abs/2603.11664v2) | Siquan Huang et al. | arXiv | Self-supervised and multimodal vision encoders learn strong visual representations that are... | [PDF](https://arxiv.org/pdf/2603.11664v2) |
-
-| [TennisExpert: Towards Expert-Level Analytical Sports Video Understanding](http://arxiv.org/abs/2603.13397v2) | Zhaoyu Liu et al. | arXiv | Tennis is one of the most widely followed sports, generating extensive broadcast footage with... | [PDF](https://arxiv.org/pdf/2603.13397v2) |
-
-| [UniCom: Unified Multimodal Modeling via Compressed Continuous Semantic Representations](http://arxiv.org/abs/2603.10702v1) | Yaqi Zhao et al. | arXiv | Current unified multimodal models typically rely on discrete visual tokenizers to bridge the... | [PDF](https://arxiv.org/pdf/2603.10702v1) |
-
-| [Geo-ATBench: A Benchmark for Geospatial Audio Tagging with Geospatial Semantic Context](http://arxiv.org/abs/2603.10623v1) | Yuanbo Hou et al. | arXiv | Environmental sound understanding in computational auditory scene analysis (CASA) is often... | [PDF](https://arxiv.org/pdf/2603.10623v1) |
-
-| [Dual Space Preconditioning for Gradient Descent in the Overparameterized Regime](http://arxiv.org/abs/2603.10485v2) | Reza Ghane et al. | arXiv | In this work we study the convergence properties of the Dual Space Preconditioned Gradient... | [PDF](https://arxiv.org/pdf/2603.10485v2) |
-
-| [World2Act: Latent Action Post-Training via Skill-Compositional World Models](http://arxiv.org/abs/2603.10422v1) | An Dinh Vuong et al. | arXiv | World Models (WMs) have emerged as a promising approach for post-training Vision-Language-Action... | [PDF](https://arxiv.org/pdf/2603.10422v1) |
-
-| [Why Does It Look There? Structured Explanations for Image Classification](http://arxiv.org/abs/2603.10234v1) | Jiarui Li et al. | arXiv | Deep learning models achieve remarkable predictive performance, yet their black-box nature... | [PDF](https://arxiv.org/pdf/2603.10234v1) |
-
-| [Optimal Universal Bounds for Quantum Divergences](http://arxiv.org/abs/2603.09885v1) | Gilad Gour | arXiv | We identify a universal structural principle underlying the smoothing of classical divergences:... | [PDF](https://arxiv.org/pdf/2603.09885v1) |
-
-| [Nonparametric Variational Differential Privacy via Embedding Parameter Clipping](http://arxiv.org/abs/2603.09583v2) | Dina El Zein et al. | arXiv | The nonparametric variational information bottleneck (NVIB) provides the foundation for... | [PDF](https://arxiv.org/pdf/2603.09583v2) |
-
-| [When Detectors Forget Forensics: Blocking Semantic Shortcuts for Generalizable AI-Generated Image Detection](http://arxiv.org/abs/2603.09242v1) | Chao Shuai et al. | arXiv | AI-generated image detection has become increasingly important with the rapid advancement of... | [PDF](https://arxiv.org/pdf/2603.09242v1) |
-
-| [Classification of ancient finite-entropy curve shortening flows](http://arxiv.org/abs/2603.09112v1) | Kyeongsu Choi et al. | arXiv | We prove that any ancient smooth embedded finite-entropy curve shortening flow is one of the... | [PDF](https://arxiv.org/pdf/2603.09112v1) |
-
-| [SoftJAX & SoftTorch: Empowering Automatic Differentiation Libraries with Informative Gradients](http://arxiv.org/abs/2603.08824v1) | Anselm Paulus et al. | arXiv | Automatic differentiation (AD) frameworks such as JAX and PyTorch have enabled gradient-based... | [PDF](https://arxiv.org/pdf/2603.08824v1) |
-
-| [Efficient Credal Prediction through Decalibration](http://arxiv.org/abs/2603.08495v1) | Paul Hofman et al. | arXiv | A reliable representation of uncertainty is essential for the application of modern machine... | [PDF](https://arxiv.org/pdf/2603.08495v1) |
-
-| [CinemaWorld: Generative Augmented Reality with LLMs and 3D Scene Generation for Movie Augmentation](http://arxiv.org/abs/2603.08060v1) | Keiichi Ihara et al. | arXiv | We introduce CinemaWorld, a generative augmented reality system that augments the viewer's... | [PDF](https://arxiv.org/pdf/2603.08060v1) |
-
-| [Listening with the Eyes: Benchmarking Egocentric Co-Speech Grounding across Space and Time](http://arxiv.org/abs/2603.07966v1) | Weijie Zhou et al. | arXiv | In situated collaboration, speakers often use intentionally underspecified deictic commands... | [PDF](https://arxiv.org/pdf/2603.07966v1) |
-
 | [Toward Unified Multimodal Representation Learning for Autonomous Driving](http://arxiv.org/abs/2603.07874v1) | Ximeng Tao et al. | arXiv | Contrastive Language-Image Pre-training (CLIP) has shown impressive performance in aligning... | [PDF](https://arxiv.org/pdf/2603.07874v1) |
-
-| [Variational Inference for Variable Selection in Scalar-on-Function Regression](http://arxiv.org/abs/2603.07856v1) | Ana Carolina da Cruz et al. | arXiv | In practical regression applications, multiple covariates are often measured, but not all may be... | [PDF](https://arxiv.org/pdf/2603.07856v1) |
-
-| [Breaking Training Bottlenecks: Effective and Stable Reinforcement Learning for Coding Models](http://arxiv.org/abs/2603.07777v1) | Zongqian Li et al. | arXiv | Modern code generation models exhibit longer outputs, accelerated capability growth, and changed... | [PDF](https://arxiv.org/pdf/2603.07777v1) |
-
-| [Learning Concept Bottleneck Models from Mechanistic Explanations](http://arxiv.org/abs/2603.07343v1) | Antonio De Santis et al. | arXiv | Concept Bottleneck Models (CBMs) aim for ante-hoc interpretability by learning a bottleneck... | [PDF](https://arxiv.org/pdf/2603.07343v1) |
-
-| [FastSTAR: Spatiotemporal Token Pruning for Efficient Autoregressive Video Synthesis](http://arxiv.org/abs/2603.07192v1) | Sungwoong Yune et al. | arXiv | Visual Autoregressive modeling (VAR) has emerged as a highly efficient alternative to... | [PDF](https://arxiv.org/pdf/2603.07192v1) |
-
-| [ADAS-TO: A Large-Scale Multimodal Naturalistic Dataset and Empirical Characterization of Human Takeovers during ADAS Engagement](http://arxiv.org/abs/2603.06986v1) | Yuhang Wang et al. | arXiv | Takeovers remain a key safety vulnerability in production ADAS, yet existing public resources... | [PDF](https://arxiv.org/pdf/2603.06986v1) |
-
-| [T2SGrid: Temporal-to-Spatial Gridification for Video Temporal Grounding](http://arxiv.org/abs/2603.06973v1) | Chaohong Guo et al. | arXiv | Video Temporal Grounding (VTG) aims to localize the video segment that corresponds to a natural... | [PDF](https://arxiv.org/pdf/2603.06973v1) |
-
-| [Penguin-VL: Exploring the Efficiency Limits of VLM with LLM-based Vision Encoders](http://arxiv.org/abs/2603.06569v2) | Boqiang Zhang et al. | arXiv | Vision Language Model (VLM) development has largely relied on scaling model size, which hinders... | [PDF](https://arxiv.org/pdf/2603.06569v2) |
-
-| [Robust support vector model based on bounded asymmetric elastic net loss for binary classification](http://arxiv.org/abs/2603.06257v1) | Haiyan Du et al. | arXiv | In this paper, we propose a novel bounded asymmetric elastic net ($L_{baen}$) loss function and... | [PDF](https://arxiv.org/pdf/2603.06257v1) |
-
-| [DeepSight: Bridging Depth Maps and Language with a Depth-Driven Multimodal Model](http://arxiv.org/abs/2603.06090v1) | Hao Yang et al. | arXiv | Multimodal large language models (MLLMs) have achieved impressive performance across various... | [PDF](https://arxiv.org/pdf/2603.06090v1) |
-
-| [Stabilizing Reinforcement Learning for Diffusion Language Models](http://arxiv.org/abs/2603.06743v1) | Jianyuan Zhong et al. | arXiv | Group Relative Policy Optimization (GRPO) is highly effective for post-training autoregressive... | [PDF](https://arxiv.org/pdf/2603.06743v1) |
-
-| [FontUse: A Data-Centric Approach to Style- and Use-Case-Conditioned In-Image Typography](http://arxiv.org/abs/2603.06038v1) | Xia Xin et al. | arXiv | Recent text-to-image models can generate high-quality images from natural-language prompts, yet... | [PDF](https://arxiv.org/pdf/2603.06038v1) |
-
-| [Exploring Open-Vocabulary Object Recognition in Images using CLIP](http://arxiv.org/abs/2603.05962v1) | Wei Yu Chen et al. | arXiv | To address the limitations of existing open-vocabulary object recognition methods, specifically... | [PDF](https://arxiv.org/pdf/2603.05962v1) |
-
-| [Spectral Probing of Feature Upsamplers in 2D-to-3D Scene Reconstruction](http://arxiv.org/abs/2603.05787v1) | Ling Xiao et al. | arXiv | A typical 2D-to-3D pipeline takes multi-view images as input, where a Vision Foundation Model... | [PDF](https://arxiv.org/pdf/2603.05787v1) |
-
-| [Vision-Language System using Open-Source LLMs for Gestures in Medical Interpreter Robots](http://arxiv.org/abs/2603.05751v1) | Thanh-Tung Ngo et al. | arXiv | Effective communication is vital in healthcare, especially across language barriers, where... | [PDF](https://arxiv.org/pdf/2603.05751v1) |
-
-| [TILARA: Template-Independent Line-by-line Algorithm for Radial velocity Analysis. I. Description of the code and application on a Sun-like star](http://arxiv.org/abs/2603.05445v1) | C. San Nicolas Martinez et al. | arXiv | Precise radial velocities (RVs) are commonly derived through cross-correlation or... | [PDF](https://arxiv.org/pdf/2603.05445v1) |
-
-| [CLIP-driven Zero-shot Learning with Ambiguous Labels](http://arxiv.org/abs/2603.05053v1) | Jinfu Fan et al. | arXiv | Zero-shot learning (ZSL) aims to recognize unseen classes by leveraging semantic information... | [PDF](https://arxiv.org/pdf/2603.05053v1) |
-
-| [BandPO: Bridging Trust Regions and Ratio Clipping via Probability-Aware Bounds for LLM Reinforcement Learning](http://arxiv.org/abs/2603.04918v1) | Yuan Li et al. | arXiv | Proximal constraints are fundamental to the stability of the Large Language Model reinforcement... | [PDF](https://arxiv.org/pdf/2603.04918v1) |
 
 | [Breaking the Geometric Bottleneck: Contrastive Expansion in Asymmetric Cross-Modal Distillation](http://arxiv.org/abs/2603.06698v2) | Kabir Thayani | arXiv | Knowledge distillation between asymmetric architectures often induces severe geometric... | [PDF](https://arxiv.org/pdf/2603.06698v2) |
 
 | [Guiding Diffusion-based Reconstruction with Contrastive Signals for Balanced Visual Representation](http://arxiv.org/abs/2603.04803v2) | Boyu Han et al. | arXiv | The limited understanding capacity of the visual encoder in Contrastive Language-Image... | [PDF](https://arxiv.org/pdf/2603.04803v2) |
 
-| [FocusGraph: Graph-Structured Frame Selection for Embodied Long Video Question Answering](http://arxiv.org/abs/2603.04349v1) | Tatiana Zemskova et al. | arXiv | The ability to understand long videos is vital for embodied intelligent agents, because their... | [PDF](https://arxiv.org/pdf/2603.04349v1) |
+| [Locating Demographic Bias at the Attention-Head Level in CLIP's Vision Encoder](http://arxiv.org/abs/2603.11793v1) | Alaa Yasser et al. | arXiv | Standard fairness audits of foundation models quantify that a model is biased, but not where... | [PDF](https://arxiv.org/pdf/2603.11793v1) |
 
-| [Dual Diffusion Models for Multi-modal Guided 3D Avatar Generation](http://arxiv.org/abs/2603.04307v1) | Hong Li et al. | arXiv | Generating high-fidelity 3D avatars from text or image prompts is highly sought after in virtual... | [PDF](https://arxiv.org/pdf/2603.04307v1) |
-
-| [EmbodiedSplat: Online Feed-Forward Semantic 3DGS for Open-Vocabulary 3D Scene Understanding](http://arxiv.org/abs/2603.04254v1) | Seungjun Lee et al. | arXiv | Understanding a 3D scene immediately with its exploration is essential for embodied tasks, where... | [PDF](https://arxiv.org/pdf/2603.04254v1) |
-
-| [When Visual Evidence is Ambiguous: Pareidolia as a Diagnostic Probe for Vision Models](http://arxiv.org/abs/2603.03989v1) | Qianpu Chen et al. | arXiv | When visual evidence is ambiguous, vision models must decide whether to interpret face-like... | [PDF](https://arxiv.org/pdf/2603.03989v1) |
-
-| [GIPO: Gaussian Importance Sampling Policy Optimization](http://arxiv.org/abs/2603.03955v1) | Chengxuan Lu et al. | arXiv | Post-training with reinforcement learning (RL) has recently shown strong promise for advancing... | [PDF](https://arxiv.org/pdf/2603.03955v1) |
-
-| [A Sensitivity Analysis of Multi-Event Audio Grounding in Audio LLMs](http://arxiv.org/abs/2603.03855v1) | Taehan Lee et al. | arXiv | Audio LLMs have shown a strong ability to understand audio samples, yet their reliability in... | [PDF](https://arxiv.org/pdf/2603.03855v1) |
-
-| [The Dresden Dataset for 4D Reconstruction of Non-Rigid Abdominal Surgical Scenes](http://arxiv.org/abs/2603.02985v1) | Reuben Docea et al. | arXiv | The D4D Dataset provides paired endoscopic video and high-quality structured-light geometry for... | [PDF](https://arxiv.org/pdf/2603.02985v1) |
-
-| [DREAM: Where Visual Understanding Meets Text-to-Image Generation](http://arxiv.org/abs/2603.02667v1) | Chao Li et al. | arXiv | Unifying visual representation learning and text-to-image (T2I) generation within a single model... | [PDF](https://arxiv.org/pdf/2603.02667v1) |
-
-| [Noise-Calibrated Inference from Differentially Private Sufficient Statistics in Exponential Families](http://arxiv.org/abs/2603.02010v1) | Amir Asiaee et al. | arXiv | Many differentially private (DP) data release systems either output DP synthetic data and leave... | [PDF](https://arxiv.org/pdf/2603.02010v1) |
-
-| [Non-verbal Real-time Human-AI Interaction in Constrained Robotic Environments](http://arxiv.org/abs/2603.01804v1) | Dragos Costea et al. | arXiv | We study the ongoing debate regarding the statistical fidelity of AI-generated data compared to... | [PDF](https://arxiv.org/pdf/2603.01804v1) |
-
-| [SeaVIS: Sound-Enhanced Association for Online Audio-Visual Instance Segmentation](http://arxiv.org/abs/2603.01431v1) | Yingjian Zhu et al. | arXiv | Recently, an audio-visual instance segmentation (AVIS) task has been introduced, aiming to... | [PDF](https://arxiv.org/pdf/2603.01431v1) |
-
-| [Token Reduction via Local and Global Contexts Optimization for Efficient Video Large Language Models](http://arxiv.org/abs/2603.01400v1) | Jinlong Li et al. | arXiv | Video Large Language Models (VLLMs) demonstrate strong video understanding but suffer from... | [PDF](https://arxiv.org/pdf/2603.01400v1) |
-
-| [Stabilizing Policy Optimization via Logits Convexity](http://arxiv.org/abs/2603.00963v1) | Hongzhan Chen et al. | arXiv | While reinforcement learning (RL) has been central to the recent success of large language... | [PDF](https://arxiv.org/pdf/2603.00963v1) |
-
-| [Seeing Beyond 8bits: Subjective and Objective Quality Assessment of HDR-UGC Videos](http://arxiv.org/abs/2603.00938v1) | Shreshth Saini et al. | arXiv | High Dynamic Range (HDR) user-generated (UGC) videos are rapidly proliferating across social... | [PDF](https://arxiv.org/pdf/2603.00938v1) |
+| [IsoCLIP: Decomposing CLIP Projectors for Efficient Intra-modal Alignment](http://arxiv.org/abs/2603.19862v1) | Simone Magistri et al. | arXiv | Vision-Language Models like CLIP are extensively used for inter-modal tasks which involve both... | [PDF](https://arxiv.org/pdf/2603.19862v1) |
 
 ## 🔷 CLIP for Retrieval
 
 Using CLIP for image-text retrieval, search, and matching
-
-| [IsoCLIP: Decomposing CLIP Projectors for Efficient Intra-modal Alignment](http://arxiv.org/abs/2603.19862v1) | Simone Magistri et al. | arXiv | Vision-Language Models like CLIP are extensively used for inter-modal tasks which involve both... | [PDF](https://arxiv.org/pdf/2603.19862v1) |
 
 | [LVOmniBench: Pioneering Long Audio-Video Understanding Evaluation for Omnimodal LLMs](http://arxiv.org/abs/2603.19217v1) | Keda Tao et al. | arXiv | Recent advancements in omnimodal large language models (OmniLLMs) have significantly improved... | [PDF](https://arxiv.org/pdf/2603.19217v1) |
 
